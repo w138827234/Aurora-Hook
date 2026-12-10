@@ -1,7 +1,7 @@
 {
   "code": 101,
   "name": "1.0.1",
-  "force": false,
+  "force": true,
   "minCode": 1,
   "url": "#",
   "notice": "1. 新增适配\n2. 新增\n3. 优化功能",
